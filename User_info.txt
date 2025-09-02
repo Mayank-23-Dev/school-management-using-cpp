@@ -1,0 +1,426 @@
+Mayank Dev
+A1001
+Admin1001
+Admin
+dmayank2323@gmail.com
+8933908753
+Kanpur
+Ojus Tripathi
+T1001
+Teach1001
+Teacher
+Ojus0@gmail.com
+9856231245
+Kanpur
+Arjun Mehta
+S1001
+Stu1001
+Student
+Arjun0@gmail.com
+9876543210
+New Delhi
+Neha Verma
+T1002
+Teach1002
+Teacher
+neha.verma@gmail.com
+9876501234
+Lucknow
+Neha Verma
+T1003
+Teach1003
+Teacher
+neha.verma@gmail.com
+9876543210
+Lucknow
+Sneha Kapoor
+T1004
+Teach1004
+Teacher
+sneha.kapoor@gmail.com
+9891234567
+Mumbai
+Ankit Yadav
+T1005
+Teach1005
+Teacher
+ankit.yadav@gmail.com
+9123456789
+Kanpur
+Pooja Mishra
+T1006
+Teach1006
+Teacher
+pooja.mishra@gmail.com
+9811122233
+Bhopal
+Saurabh Saxena
+T1007
+Teach1007
+Teacher
+saurabh.saxena@gmail.com
+9765432109
+Jaipur
+Kritika Singh
+T1008
+Teach1008
+Teacher
+kritika.singh@gmail.com
+9654321098
+Varanasi
+Amit Tandon
+T1009
+Teach1009
+Teacher
+amit.tandon@gmail.com
+9543210987
+Noida
+Ritika Jain
+T1010
+Teach1010
+Teacher
+ritika.jain@gmail.com
+9432109876
+Agra
+Priya Sharma
+S1002
+Stu1002
+Student
+priya.sharma@gmail.com
+9123456780
+Mumbai
+Rohit Verma
+S1003
+Stu1003
+Student
+rohit.verma@gmail.com
+9812345670
+Kanpur
+Anjali Singh
+S1004
+Stu1004
+Student
+anjali.singh@gmail.com
+9876504321
+Lucknow
+Karan Yadav
+S1005
+Stu1005
+Student
+karan.yadav@gmail.com
+9823456712
+Delhi
+Simran Kaur
+S1006
+Stu1006
+Student
+simran.kaur@gmail.com
+9765432189
+Chandigarh
+Manish Gupta
+S1007
+Stu1007
+Student
+manish.gupta@gmail.com
+9654321789
+Varanasi
+Ritika Mishra
+S1008
+Stu1008
+Student
+ritika.mishra@gmail.com
+9543216789
+Bhopal
+Deepak Chauhan
+S1009
+Stu1009
+Student
+deepak.chauhan@gmail.com
+9432167890
+Jaipur
+Sakshi Pandey
+S1010
+Stu1010
+Student
+sakshi.pandey@gmail.com
+9321678901
+Agra
+Vivek Sharma
+S1011
+Stu1011
+Student
+vivek.sharma@gmail.com
+9876123450
+Kanpur
+Nisha Rawat
+S1012
+Stu1012
+Student
+nisha.rawat@gmail.com
+9765012349
+Lucknow
+Aman Tiwari
+S1013
+Stu1013
+Student
+aman.tiwari@gmail.com
+9650123498
+Delhi
+Kavya Kapoor
+S1014
+Stu1014
+Student
+kavya.kapoor@gmail.com
+9541234987
+Mumbai
+Sandeep Jaiswal
+S1015
+Stu1015
+Student
+sandeep.jaiswal@gmail.com
+9432123456
+Bhopal
+Shreya Saxena
+S1016
+Stu1016
+Student
+shreya.saxena@gmail.com
+9321654789
+Varanasi
+Aditya Jain
+S1017
+Stu1017
+Student
+aditya.jain@gmail.com
+9876543219
+Jaipur
+Pallavi Chaturvedi
+S1018
+Stu1018
+Student
+pallavi.chaturvedi@gmail.com
+9765432109
+Agra
+Harsh Vardhan
+S1019
+Stu1019
+Student
+harsh.vardhan@gmail.com
+9654321098
+Lucknow
+Megha Rani
+S1020
+Stu1020
+Student
+megha.rani@gmail.com
+9543210987
+Delhi
+Rajesh Patel
+S1021
+Stu1021
+Student
+rajesh.patel@gmail.com
+9432109876
+Ahmedabad
+Tanya Gupta
+S1022
+Stu1022
+Student
+tanya.gupta@gmail.com
+9321098765
+Mumbai
+Mohit Bansal
+S1023
+Stu1023
+Student
+mohit.bansal@gmail.com
+9876012345
+Kanpur
+Aarti Sinha
+S1024
+Stu1024
+Student
+aarti.sinha@gmail.com
+9760123456
+Lucknow
+Rohini Dubey
+S1025
+Stu1025
+Student
+rohini.dubey@gmail.com
+9650123457
+Delhi
+Anurag Singh
+S1026
+Stu1026
+Student
+anurag.singh@gmail.com
+9541234568
+Bhopal
+Komal Verma
+S1027
+Stu1027
+Student
+komal.verma@gmail.com
+9432345678
+Jaipur
+Abhishek Mishra
+S1028
+Stu1028
+Student
+abhishek.mishra@gmail.com
+9321456789
+Varanasi
+Shruti Agarwal
+S1029
+Stu1029
+Student
+shruti.agarwal@gmail.com
+9876234567
+Agra
+Rahul Khanna
+S1030
+Stu1030
+Student
+rahul.khanna@gmail.com
+9765345678
+Delhi
+Monika Rathi
+S1031
+Stu1031
+Student
+monika.rathi@gmail.com
+9653456789
+Mumbai
+Gaurav Tandon
+S1032
+Stu1032
+Student
+gaurav.tandon@gmail.com
+9542567890
+Kanpur
+Nidhi Chauhan
+S1033
+Stu1033
+Student
+nidhi.chauhan@gmail.com
+9432678901
+Lucknow
+Ankit Sharma
+S1034
+Stu1034
+Student
+ankit.sharma@gmail.com
+9321789012
+Jaipur
+Pooja Yadav
+S1035
+Stu1035
+Student
+pooja.yadav@gmail.com
+9217890123
+Delhi
+Saurabh Malhotra
+S1036
+Stu1036
+Student
+saurabh.malhotra@gmail.com
+9876901234
+Agra
+Kirti Rajput
+S1037
+Stu1037
+Student
+kirti.rajput@gmail.com
+9768012345
+Varanasi
+Yashwant Chauhan
+S1038
+Stu1038
+Student
+yashwant.chauhan@gmail.com
+9659123456
+Kanpur
+Divya Sharma
+S1039
+Stu1039
+Student
+divya.sharma@gmail.com
+9541234567
+Lucknow
+Prateek Awasthi
+S1040
+Stu1040
+Student
+prateek.awasthi@gmail.com
+9432345670
+Delhi
+Isha Arora
+S1041
+Stu1041
+Student
+isha.arora@gmail.com
+9321456701
+Mumbai
+Rajat Kapoor
+S1042
+Stu1042
+Student
+rajat.kapoor@gmail.com
+9214567012
+Bhopal
+Snehal Joshi
+S1043
+Stu1043
+Student
+snehal.joshi@gmail.com
+9876078901
+Pune
+Tarun Sethi
+S1044
+Stu1044
+Student
+tarun.sethi@gmail.com
+9760789012
+Kanpur
+Shalini Gupta
+S1045
+Stu1045
+Student
+shalini.gupta@gmail.com
+9650890123
+Lucknow
+Naveen Sharma
+S1046
+Stu1046
+Student
+naveen.sharma@gmail.com
+9540901234
+Delhi
+Khushi Verma
+S1047
+Stu1047
+Student
+khushi.verma@gmail.com
+9432012345
+Mumbai
+Akash Tiwari
+S1048
+Stu1048
+Student
+akash.tiwari@gmail.com
+9321123456
+Jaipur
+Renu Saxena
+S1049
+Stu1049
+Student
+renu.saxena@gmail.com
+9211234567
+Agra
+Manoj Pandey
+S1050
+Stu1050
+Student
+manoj.pandey@gmail.com
+9876123098

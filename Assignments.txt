@@ -1,0 +1,100 @@
+H1001
+Maths NCERT Homework
+Complete Maths Exercise-3.1 from NCERT
+2025-08-25
+T1001
+H1002
+Science Project
+Prepare a model on Photosynthesis
+2025-08-27
+T1001
+H1003
+English Essay
+Write an essay on Environmental Awareness
+2025-08-25
+T1002
+H1004
+History Assignment
+Prepare a timeline of Indian Freedom Struggle
+2025-08-27
+T1002
+H1005
+Physics Lab
+Conduct experiment on Motion
+2025-08-25
+T1003
+H1006
+Chemistry Assignment
+Balance chemical equations
+2025-08-27
+T1003
+H1007
+Biology Report
+Observe and describe plant cell structure
+2025-08-25
+T1004
+H1008
+Geography Assignment
+Draw the map of major rivers of India
+2025-08-27
+T1004
+H1009
+Computer Science Homework
+Write a simple program in C++
+2025-08-25
+T1005
+H1010
+Mathematics Project
+Create a geometry model using cardboard
+2025-08-27
+T1005
+H1011
+Economics Assignment
+Analyze inflation trends in India
+2025-08-25
+T1006
+H1012
+Political Science Homework
+Write an essay on Democracy
+2025-08-27
+T1006
+H1013
+English Literature
+Read and summarize a short story
+2025-08-25
+T1007
+H1014
+History Homework
+Write about ancient civilizations
+2025-08-27
+T1007
+H1015
+Physics Lab
+Measure speed using pendulum
+2025-08-25
+T1008
+H1016
+Chemistry Lab
+Observe reactions between acids and bases
+2025-08-27
+T1008
+H1017
+Biology Assignment
+Document photosynthesis process
+2025-08-25
+T1009
+H1018
+Geography Project
+Create a relief map of a hill station
+2025-08-27
+T1009
+H1019
+Computer Science Project
+Build a simple calculator program
+2025-08-25
+T1010
+H1020
+Mathematics Homework
+Solve problems from Chapter 5
+2025-08-27
+T1010
